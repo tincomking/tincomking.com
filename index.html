@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tincomking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0b; --bg-card: #141414; --border: #222;
+      --text: #e8e8e8; --text-dim: #777; --accent: #fff;
+      --font: 'Inter', -apple-system, sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font); background: var(--bg); color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    .page { max-width: 480px; padding: 40px 24px; text-align: center; }
+    h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 8px; }
+    .sub { color: var(--text-dim); font-size: 14px; margin-bottom: 32px; }
+    .links { display: flex; flex-direction: column; gap: 10px; }
+    .links a {
+      display: block; padding: 14px 20px; border-radius: 10px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      color: var(--text); text-decoration: none; font-size: 14px;
+      font-weight: 500; transition: all 0.15s;
+    }
+    .links a:hover { border-color: #444; background: #1a1a1a; }
+    .links a .label { font-family: var(--mono); font-size: 12px; color: var(--text-dim); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>tincomking</h1>
+    <p class="sub">Research & Analysis</p>
+    <div class="links">
+      <a href="/gametheory/">
+        BTC 云算力定价博弈分析
+        <div class="label">Game Theory · 26 Epochs · Nash Equilibrium</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
